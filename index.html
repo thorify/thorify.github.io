@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>thorify</title>
+<meta name="description" content="Self-hosting, prywatność i dane. Projekty, które działają na własnym serwerze.">
+<meta name="theme-color" content="#1a0f2b">
+<meta property="og:title" content="thorify">
+<meta property="og:description" content="Self-hosting, prywatność i dane. Projekty, które działają na własnym serwerze.">
+<meta property="og:image" content="https://thorify.github.io/og.png">
+<meta property="og:url" content="https://thorify.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="pl" href="https://thorify.github.io/">
+<link rel="alternate" hreflang="en" href="https://thorify.github.io/en/">
+<link rel="alternate" hreflang="x-default" href="https://thorify.github.io/en/">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="f-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=3">
+</head>
+<body>
+<section class="hero">
+  <canvas id="rune" style="pointer-events:none" aria-hidden="true"></canvas>
+  <a class="lang" href="en/" lang="en" hreflang="en">English</a>
+  <div class="say">
+    <p class="nick">thorify</p>
+    <h1>Moje dane,<br>mój serwer.</h1>
+    <p class="lead">Na co dzień analizuję dane. Po godzinach stawiam u siebie to, co zwykle leży w cudzej chmurze.</p>
+    <p><a class="main" href="https://github.com/thorify">GitHub</a></p>
+  </div>
+</section>
+
+<main>
+  <article class="work">
+    <div>
+      <h2>cbosa-lokalnie</h2>
+      <p>W grudniu 2026 NSA udostępnił całą bazę orzeczeń sądów administracyjnych jako jeden plik, bez opisu, co jest w środku. Ten projekt robi z niego wyszukiwarkę na własnym serwerze.</p>
+      <p>Szuka słów razem z odmianą, dokładnych fraz i sygnatur. Nowe orzeczenia dociąga sam.</p>
+      <dl>
+        <div><dt>archiwum</dt><dd>9 GB</dd></div>
+        <div><dt>gotowa baza</dt><dd>28 GB</dd></div>
+        <div><dt>import</dt><dd>2 godz.</dd></div>
+      </dl>
+      <p class="go"><a class="main" href="https://github.com/thorify/cbosa-lokalnie">Kod i instrukcja</a></p>
+    </div>
+    <a class="shot" href="https://github.com/thorify/cbosa-lokalnie" tabindex="-1" aria-hidden="true"><img src="cbosa.webp" width="1416" height="934" alt="" loading="lazy"></a>
+  </article>
+
+  <section class="about">
+    <h2>Czym się zajmuję</h2>
+    <ul>
+      <li><b>Własny serwer</b> Debian i Docker, stacki trzymane w gicie. Kopie zapasowe, które da się odtworzyć.</li>
+      <li><b>Prywatność</b> GrapheneOS i życie bez Google. Usługi dostępne dla mnie, a nie dla świata.</li>
+      <li><b>Dom</b> Home Assistant, ogrzewanie i pomiary. Bez cudzej chmury po drodze.</li>
+      <li><b>Dane</b> Python, SQL i DuckDB. Lubię surowe pliki, których nikt nie opisał.</li>
+    </ul>
+  </section>
+</main>
+
+<footer>
+  <a href="https://github.com/thorify">github.com/thorify</a>
+  <a href="en/" lang="en" hreflang="en">English version</a>
+</footer>
+<script src="rune.js?v=3"></script>
+</body>
+</html>
